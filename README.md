@@ -1,4 +1,4 @@
-# outclerk skills
+# skills
 
 Agent skills shared across outclerk projects. This repo is the single source:
 change a skill here, never in a project's copy.
@@ -13,9 +13,9 @@ change a skill here, never in a project's copy.
 npx skills add outclerk/skills
 ```
 
-This copies the skills into `.agents/skills/`, links them for each agent
-(`.claude/skills/` for Claude Code), and records the source in
-`skills-lock.json`. Commit all three.
+This copies the skills into each agent's folder (`.claude/skills/` for
+Claude Code; for several agents, one copy in `.agents/skills/` linked from
+each) and records the source in `skills-lock.json`. Commit both.
 
 After a change lands here, pull it into a project:
 
